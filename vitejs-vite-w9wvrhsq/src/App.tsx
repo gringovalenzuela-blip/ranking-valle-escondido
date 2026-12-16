@@ -28,7 +28,7 @@ import {
 const ADMIN_PIN = 'VE2027';
 
 // Cancha Par 70 (vuelta de 9 hoyos repetida: 35 + 35)
-const NINE_HOLE_PARS = [4, 4, 3, 5, 4, 3, 4, 4, 4];
+const NINE_HOLE_PARS = [4, 5, 4, 3, 4, 4, 4, 3, 4];
 const COURSE_PARS = [...NINE_HOLE_PARS, ...NINE_HOLE_PARS];
 const TOTAL_PAR = COURSE_PARS.reduce((a, b) => a + b, 0); // 70
 

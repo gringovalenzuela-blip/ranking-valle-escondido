@@ -189,7 +189,7 @@ export default function App() {
 
   // Estado del formulario de tarjeta
   const [playerName, setPlayerName] = useState('');
-  const [division, setDivision] = useState<Division>('Varones A');
+  const [division, setDivision] = useState<Division>('Varones');
   const [month, setMonth] = useState(MONTHS_2027[0]);
   const [scores, setScores] = useState<number[]>([...COURSE_PARS]);
   const [submitting, setSubmitting] = useState(false);
